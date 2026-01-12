@@ -1,0 +1,54 @@
+@charset "utf-8";
+/* CSS Document */
+*{
+	margin:auto;
+}
+.khung{
+	width: 900px;
+	height: 1000px;
+	border: 1px solid #BAECED;
+	background:#00FFBB;
+}
+.khung1{
+	clear:both;
+	width: 700px;
+	height: 500px;
+	border: 1px solid #BAECED;
+	background:#34F5DF;
+}
+.khung2{
+	clear:both;
+	width: 700px;
+	height: 300px;
+	border: 1px solid #BAECED;
+	background:#FFFFFF;
+}
+.chu{
+	text-align: center;
+}
+.vanban{
+	text-align: center;
+}
+.cot1{
+	width: 200px;
+	height: 250px;
+	border: 1px solid #B7ABAC ;
+	background:#BEE4D1;
+	float:left;
+	margin-left:20px;
+}
+.cot2{
+	width: 200px;
+	height: 200px;
+	background:#34F5DF;
+	float:left;
+	margin-left:10px;
+}
+.cot3{
+	width: 100px;
+	height: 50px;
+	background:#FFFFFF;
+	float:right;
+}
+	
+
